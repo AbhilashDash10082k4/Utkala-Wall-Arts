@@ -1,42 +1,45 @@
 # Utkala Wall Arts
 
-A digital platform for Utkala Wall Arts, serving residential and commercial customers in Bhubaneswar, Odisha.
+Premium interior design, wall art and decor website for the Bhubaneswar market.
 
-## Product direction
+## Current implementation
 
-- Premium, editorial 2D website showcasing real services and completed projects.
-- Product catalogue for ready-stock and made-to-order items.
-- Quotation-led sales for products and services.
-- Lightweight, owner-operated CRM for enquiries, customers, quotations and follow-ups.
-- SEO-first content architecture; an interactive 3D showroom is a later phase.
+The first 2D website slice is in progress:
+- Editorial hero with staged entrance animation.
+- Responsive navigation.
+- About, featured visual directions, services, collections and process sections.
+- Sticky card-stack presentation on larger screens with a mobile fallback.
+- Responsive footer and SEO metadata foundation.
+- Reduced-motion support.
 
-## Initial implementation scope
+## Important content note
 
-This repository is being initialized from an empty state. The first implementation milestone establishes the project specification and architecture before application code is introduced.
+The current visual images are temporary Unsplash inspiration imagery, not verified Utkala Wall Arts project photographs. Replace them with the company's approved portfolio before launch. Verified phone/email, address and social links are not yet supplied, so no contact details are fabricated.
 
-See:
-- [Product requirements](docs/PRD.md)
-- [Design system](docs/DESIGN.md)
-- [Architecture](docs/ARCHITECTURE.md)
-- [Database plan](docs/DATABASE.md)
-- [SEO and AEO plan](docs/SEO-AEO.md)
-- [Implementation plan](docs/IMPLEMENTATION-PLAN.md)
+## Stack
 
-## Confirmed business inputs
+Next.js 15, React 19, TypeScript, Tailwind CSS, GSAP (reserved for subsequent choreography work) and Lucide icons.
 
-- Market: Odisha
-- Initial service location: Bhubaneswar
-- Customers: B2C and B2B
-- Offerings: interior design, wall art/decor, murals/paintings, 3D wall panels/textures, custom artwork, furniture/home decor, and complete interior execution
-- Product fulfilment: ready stock and made to order
-- Pricing: quotation-based for products and services
-- Assets: professional photographs and existing project portfolio
-- Operations: initially one operator
+## Setup
 
-## Planned stack
+```bash
+npm install
+npm run dev
+```
 
-Next.js, TypeScript, Tailwind CSS, PostgreSQL (Supabase), Drizzle ORM, Supabase Auth and Storage. Animation and 3D libraries will be added only when their relevant implementation phases begin.
+Open http://localhost:3000.
 
-## Status
+## Checks
 
-Planning and foundation. No production deployment, payment integration or customer data migration has been performed.
+```bash
+npm run typecheck
+npm run build
+```
+
+## Next
+
+1. Replace temporary imagery with supplied brand/project assets.
+2. Add working enquiry form and secure lead-capture endpoint.
+3. Add CMS/catalogue and owner CRM.
+4. Add verified local-business details and full SEO content.
+5. Build the optional 3D showroom after the 2D experience is approved.

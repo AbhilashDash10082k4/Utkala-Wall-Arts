@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://utkalawallarts.com"),
   title: {
     default: "Utkala Wall Arts | Thoughtful Interiors & Wall Expressions",
     template: "%s | Utkala Wall Arts",
