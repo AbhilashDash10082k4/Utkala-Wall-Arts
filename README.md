@@ -1,45 +1,27 @@
 # Utkala Wall Arts
 
-Premium interior design, wall art and decor website for the Bhubaneswar market.
-
-## Current implementation
-
-The first 2D website slice is in progress:
-- Editorial hero with staged entrance animation.
-- Responsive navigation.
-- About, featured visual directions, services, collections and process sections.
-- Sticky card-stack presentation on larger screens with a mobile fallback.
-- Responsive footer and SEO metadata foundation.
-- Reduced-motion support.
-
-## Important content note
-
-The current visual images are temporary Unsplash inspiration imagery, not verified Utkala Wall Arts project photographs. Replace them with the company's approved portfolio before launch. Verified phone/email, address and social links are not yet supplied, so no contact details are fabricated.
+Next.js website prototype for Utkala Wall Arts, Bhubaneswar.
 
 ## Stack
+Next.js 15, React 19, TypeScript, Tailwind CSS, GSAP ScrollTrigger and Lenis.
 
-Next.js 15, React 19, TypeScript, Tailwind CSS, GSAP (reserved for subsequent choreography work) and Lucide icons.
+## Run locally
+1. Run npm install.
+2. Copy .env.example to .env.local.
+3. Set NEXT_PUBLIC_WHATSAPP_NUMBER to the business WhatsApp number in international digits-only format.
+4. Run npm run dev.
 
-## Setup
+## WhatsApp enquiry hand-off
+The form composes a structured message and opens https://wa.me/NUMBER?text=... . The visitor must review and press Send in WhatsApp. It does not silently send messages. Configure NEXT_PUBLIC_WHATSAPP_NUMBER before testing.
 
-```bash
-npm install
-npm run dev
-```
+For automatic delivery without the visitor pressing Send, implement WhatsApp Business Platform / Cloud API with a verified business setup, access token, phone-number ID, backend endpoint/webhook, explicit user consent and applicable template/24-hour-window rules. Never expose the API token in browser code.
 
-Open http://localhost:3000.
+## Prototype boundaries
+- Images and editorial copy are mock inspiration, not verified Utkala projects.
+- CRM is a UI prototype with sample records; it has no authentication or persistence. Do not expose it publicly with real customer information.
+- Contact form opens WhatsApp; no lead is stored server-side.
+- Room photos / floor plans must be attached by the visitor in WhatsApp after the chat opens. Private upload storage is not configured.
+- Verified phone, address, social links, authors and real project content remain unconfigured.
 
 ## Checks
-
-```bash
-npm run typecheck
-npm run build
-```
-
-## Next
-
-1. Replace temporary imagery with supplied brand/project assets.
-2. Add working enquiry form and secure lead-capture endpoint.
-3. Add CMS/catalogue and owner CRM.
-4. Add verified local-business details and full SEO content.
-5. Build the optional 3D showroom after the 2D experience is approved.
+Run npm run typecheck and npm run build before deployment.

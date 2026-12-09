@@ -1,0 +1,1 @@
+import {CrmWorkspace} from "@/components/crm/workspace";export const metadata={title:"Owner CRM | Utkala Wall Arts",robots:{index:false,follow:false}};export default async function CrmPage({params}:{params:Promise<{slug?:string[]}>}){const{slug=[]}=await params;return <CrmWorkspace path={slug.join("/")}/>}
