@@ -16,7 +16,7 @@ Admin auth; create/edit/publish services, products, categories and projects; rea
 Owner dashboard, lead capture/manual creation, customers, enquiries, follow-up tasks, quotation builder/revisions/PDF and activity history. Acceptance: submitted website enquiry creates CRM lead; ownership checks enforced; sent quote revisions immutable.
 
 ## Milestone 4 — SEO/AEO launch
-Metadata, canonicals, sitemap, robots, valid structured data, Bhubaneswar local content using verified details, Search Console and analytics. Acceptance: crawlable pages, accurate facts, measured form conversions.
+Metadata, canonicals, sitemap, robots, valid structured data, Bhubaneswar local content using verified details, Search Console and analytics. Acceptance: crawlable pages, accurate business facts, measured form conversions.
 
 ## Milestone 5 — Inventory/projects
 Stock movements/reservations, made-to-order statuses, confirmed orders, projects/milestones/files and payment records. Acceptance: available stock = on-hand - reserved; movements auditable; money uses integer paise.
@@ -28,4 +28,4 @@ One optimized room scene, wall finish variants, artwork hotspots, camera choreog
 WhatsApp Business Platform with consent/templates, transactional email, calendar and customer portal if operationally justified.
 
 ## Working rules
-Small reviewable changes; no dependency without feature need; no invented portfolio/prices/testimonials; no secrets committed; run lint, typecheck, tests and production build before merge; keep default branch deployable.
+Small reviewable changes; no dependency without a feature need; no invented portfolio/prices/testimonials; no secrets committed; run lint, typecheck, tests and production build before merge; keep default branch deployable.
