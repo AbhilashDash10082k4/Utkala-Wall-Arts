@@ -1,1 +1,0 @@
-Branch workflow verification: this file ensures the project-foundation branch has a commit distinct from main. It can be removed in a later cleanup commit.

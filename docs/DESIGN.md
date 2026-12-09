@@ -1,7 +1,7 @@
 # Design System
 
 ## Direction
-Contemporary Indian design studio: warm, material-led, editorial and premium. Real company photography is the primary visual asset. Avoid a generic ecommerce look.
+Contemporary Indian design studio: warm, material-led, editorial and premium. Real company photography is the primary visual asset; avoid a generic ecommerce look.
 
 ## Colour tokens
 | Token | Hex | Usage |
@@ -16,16 +16,16 @@ Contemporary Indian design studio: warm, material-led, editorial and premium. Re
 Use accessible text contrast; bronze is decorative, not body text by default.
 
 ## Typography
-Editorial headings: Cormorant Garamond (Georgia fallback). Body: Manrope (system sans fallback). UI labels: DM Sans (system sans fallback). Load efficiently with next/font when suitable.
+Editorial headings: Cormorant Garamond (Georgia fallback). Body: Manrope (system sans fallback). UI labels: DM Sans (system sans fallback). Load efficiently with next/font when appropriate.
 
 ## Layout
-Spacious editorial composition, image-led hero, concise headline and clear consultation CTA, alternating image/text sections, consistent project-card aspect ratios, restrained borders/shadows and mobile-first layouts. Do not make interactions hover-dependent.
+Spacious editorial composition, image-led hero, concise headline and clear consultation CTA, alternating image/text sections, consistent project-card ratios, restrained borders/shadows and mobile-first layouts. No hover-only interactions.
 
 ## Motion
-Respect prefers-reduced-motion and never hide essential content until animation completes. Hero sequence: photograph reveal, navigation, headline by line/word, supporting copy, CTA. Featured project cards: scroll-pinned stack on suitable desktop viewports; active card moves forward while prior card scales/fades subtly. Touch/reduced-motion fallback is a normal grid or horizontal gallery. About: split reveal and text stagger. Services: subtle image zoom. Process: line draw and step reveal. Portfolio: staggered image reveal. CTA: subtle image reveal. No custom cursor on touch devices or scroll hijacking.
+Respect prefers-reduced-motion and never hide essential content until animation completes. Hero order: photograph reveal, navigation, headline by line/word, supporting copy, CTA. Featured project cards: scroll-pinned stack on suitable desktop viewports; active card moves forward while previous card scales/fades subtly. Touch/reduced-motion fallback is a normal grid/gallery. About: split reveal and text stagger. Services: subtle image zoom. Process: line draw and step reveal. Portfolio: staggered reveal. CTA: subtle image reveal. No scroll hijacking or custom cursor on touch devices.
 
 ## Accessibility
 Semantic anchors for navigation, buttons for actions, focus-visible styles, keyboard controls, accessible form errors, descriptive alt text and status not communicated by colour alone.
 
-## Later 3D direction
+## Later 3D
 One optional lazy-loaded room scene with static fallback. Keep navigation, core content and quotation form in HTML. 3D enhances material exploration but never blocks access.
